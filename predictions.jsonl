@@ -302,3 +302,4 @@
 {"time": "2026-12-03T11:21:01.780+00:00", "model_version": "v1", "inputs": {"cgpa": 6.09, "internships": 0, "projects": 1, "coding_score": 75.4}, "probability": 0.1229, "latency_ms": 0.88, "shadow": {"version": "v2", "probability": 0.0447}}
 {"time": "2026-12-03T11:21:03.810+00:00", "model_version": "v1", "inputs": {"cgpa": 5.78, "internships": 0, "projects": 3, "coding_score": 68.1}, "probability": 0.1039, "latency_ms": 1.0, "shadow": {"version": "v2", "probability": 0.1989}}
 {"time": "2026-12-03T11:21:05.871+00:00", "model_version": "v1", "inputs": {"cgpa": 5.78, "internships": 0, "projects": 1, "coding_score": 89.1}, "probability": 0.1548, "latency_ms": 1.31, "shadow": {"version": "v2", "probability": 0.0726}}
+{"time": "2026-12-03T14:12:15.017+00:00", "model_version": "v1", "inputs": {"cgpa": 8.2, "internships": 2, "projects": 4, "coding_score": 75.0}, "probability": 0.9299, "latency_ms": 45.41}
